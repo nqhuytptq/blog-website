@@ -12,6 +12,15 @@
     margin-right: 15%;
     gap: 10px;
 }
+.posts-header-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-left: 92px;
+    margin-right: 15%;
+    gap: 10px;
+}
 .posts-header p {
     display: inline-block;
     font-family: "Montserrat";
@@ -126,7 +135,7 @@ button.btn-save {
     .posts-section {
         width: 91%;
     }
-    .posts-header {
+    .posts-header, .posts-header-meta {
         margin-left: 0px;
         margin-right: 0%;
     }
@@ -152,5 +161,67 @@ button.btn-save {
         width: 66px;
         font-size: 0;
         justify-content: left;
+    }
+}
+@media (max-width: 375px) {
+    .posts-section {
+        width: 100%;
+        padding: 0 16px;
+        margin: 20px auto;
+    }
+
+    .posts-header {
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 24px;
+        display: flex;
+    }
+    .posts-header-meta {
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .group-category h3 {
+        display: none !important;
+    }
+    .group-category .extend {
+        display: none !important;
+    }
+
+    .posts-content {
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
+
+    .posts-content h2 {
+        font-size: 21px;
+        line-height: 28px;
+        color: #3b4144;
+    }
+
+    button.btn-mail {
+        width: 105px;
+        font-size: 0;
+        justify-content: center;
+    }
+
+    button.btn-share {
+        width: 105px;
+        font-size: 0;
+        justify-content: center;
+    }
+
+    button.btn-save {
+        width: 105px;
+        font-size: 0;
+        justify-content: center;
+    }
+
+    .btn i {
+        font-size: 20px !important;
     }
 }

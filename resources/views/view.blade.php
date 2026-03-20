@@ -21,9 +21,8 @@
                         augue amet. Nisi augue sit euismod </h2>
                 </div>
 
-                <div class="posts-header">
-                    <p> Xã hội - Quang Anh Trần - 24/02/2020</p>
-
+                <div class="posts-header-meta">
+                        <p class="list-meta"><span>Xã hội</span> • Quang Anh Trần • 24/02/2020</p>
                     <div class="group-category">
                         <button class="btn btn-mail">
                             <i style="font-size: 20px;" class="fa-solid fa-envelope"></i> Gửi mail
@@ -81,7 +80,7 @@
                     <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
                     <div class="list-content">
                         <h4>Making a Housing Wage: Where Teachers, First Responders...</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
+                        <p class="list-meta"><span>Xã hội</span> • Quang Anh Trần • 24/02/2020</p>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus...</p>
                     </div>
                 </div>
@@ -89,14 +88,14 @@
                     <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
                     <div class="list-content">
                         <h4>Making a Housing Wage: Where Teachers, First Responders...</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
+                        <p class="list-meta"><span>Xã hội</span> • Quang Anh Trần • 24/02/2020</p>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
                     </div>
                 </div>
                 <div class="posts-header">
                     <p style="font-size: 18px;line-height: 27px;color: #3B4144;"> Tin thịnh hành</p>
                     <a href="#">
-                        <p
+                        <p class="extend"
                             style="font-weight: 400;font-size: 15px;line-height: 22px;letter-spacing: 0.001em;color: #3B4144;">
                             Xem tất cả </p>
                     </a>
@@ -106,7 +105,7 @@
                     <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
                     <div class="list-content">
                         <h4>Making a Housing Wage: Where Teachers, First Responders...</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
+                        <p class="list-meta"><span>Xã hội</span> • Quang Anh Trần • 24/02/2020</p>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus...</p>
                     </div>
                 </div>
@@ -114,7 +113,7 @@
                     <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
                     <div class="list-content">
                         <h4>Making a Housing Wage: Where Teachers, First Responders...</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
+                        <p class="list-meta"><span>Xã hội</span> • Quang Anh Trần • 24/02/2020</p>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
                     </div>
                 </div>

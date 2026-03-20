@@ -37,23 +37,32 @@
                 </div>
                 <div class="news-container">
                     <div class="news-main">
-                        <img src="https://elemental-cleaning.co.uk/wp-content/uploads/2024/06/Real-Estate-Provide-Image.png">
+                        <img
+                            src="https://elemental-cleaning.co.uk/wp-content/uploads/2024/06/Real-Estate-Provide-Image.png">
                         <div class="news-main-text">
-                            <h3>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live Where They Work</h3>
-                            <p>Xã hội - Quang Anh Trần - 24/02/2020</p>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
+                            <h3>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
+                                Where They Work</h3>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus,
+                                interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id
+                                vitae...</p>
                         </div>
                     </div>
                     <div class="news-side">
                         <div class="news-item">
-                            <img src="https://www.areadomani.it/wp-content/uploads/2015/12/Fotografia-e-prospettiva-alcuni-esempi.jpg">
-                            <h3>Making a Housing Wage: Where  Restaurant Workers Can They Work</h3>
-                            <p>Xã hội - 24/02/2020</p>
+                            <img
+                                src="https://www.areadomani.it/wp-content/uploads/2015/12/Fotografia-e-prospettiva-alcuni-esempi.jpg">
+                            <h3>Making a Housing Wage: Where Restaurant Workers Can They Work</h3>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
                         </div>
                         <div class="news-item">
-                            <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85,fit=scale-down,format=auto,trim=1841;0;1732;0,width=2560,height=2113/image/492259765/c41d14f3-5731-4b16-bf37-bfeb48648ab6.jpg">
-                            <h3>Making a Housing Wage: Where  Restaurant Workers Can They Work</h3>
-                            <p>Xã hội - 24/02/2020</p>
+                            <img
+                                src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85,fit=scale-down,format=auto,trim=1841;0;1732;0,width=2560,height=2113/image/492259765/c41d14f3-5731-4b16-bf37-bfeb48648ab6.jpg">
+                            <h3>Making a Housing Wage: Where Restaurant Workers Can They Work</h3>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
                         </div>
                     </div>
                 </div>
@@ -77,12 +86,26 @@
                         <div class="video-item">
                             <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
                             <h3>Making a Housing Wage: Where Restaurant .</h3>
-                            <p>Xã hội - 24/02/2020</p>
+                        <p class="list-meta">456.204 views - 24/02/2020</p>
+
+                        </div>
+                        <div class="video-item">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+                            <h3>Making a Housing Wage: Where Restaurant .</h3>
+                        <p class="list-meta">456.204 views - 24/02/2020</p>
+
+                        </div>
+                        <div class="video-item">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+                            <h3>Making a Housing Wage: Where Restaurant .</h3>
+                        <p class="list-meta">456.204 views - 24/02/2020</p>
+
                         </div>
                         <div class="video-item">
                             <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
                             <h3>Making a Housing Wage: Where Restaurant </h3>
-                            <p>Xã hội - 24/02/2020</p>
+                        <p class="list-meta">456.204 views - 24/02/2020</p>
+
                         </div>
 
                     </div>
@@ -94,27 +117,37 @@
                 </div>
 
                 <div class="list-item-container">
-                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
                     <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live Where They Work</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
+                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
+                            Where They Work</h4>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
+                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
+                    </div>
+                </div>
+                </div>
+                <div class="list-item-container">
+                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
+                    <div class="list-content">
+                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
+                            Where They Work</h4>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
+                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
                     </div>
                 </div>
                 <div class="list-item-container">
                     <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
                     <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live Where They Work</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
-                    </div>
-                </div>
-                <div class="list-item-container">
-                    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
-                    <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live Where They Work</h4>
-                        <p>Xã hội • Quang Anh Trần • 24/02/2020</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
+                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
+                            Where They Work</h4>
+                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
+                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
                     </div>
                 </div>
 
