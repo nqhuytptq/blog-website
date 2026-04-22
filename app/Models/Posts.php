@@ -17,6 +17,7 @@ class Posts extends Model
 
     protected $fillable = [
         'title',
+        'thumbnail',
         'content',
         'description',
         'category_id',
@@ -24,7 +25,7 @@ class Posts extends Model
         'created_by',
         'status',
         'created_at',
-        'update_at'
+        'updated_at'
     ];
     public function tags()
     {
@@ -32,7 +33,7 @@ class Posts extends Model
     }
     public function users()
     {
-        return $this->belongsTo(Users::class, 'created_by');
+        return $this->belongsTo(User::class, 'created_by');
     }
     public function categories()
     {
@@ -47,7 +48,7 @@ class Posts extends Model
     public function likePosts()
     {
         return $this->belongsToMany(
-            Users::class,
+            User::class,
             'like_posts',
             'post_id',
             'user_id'

@@ -1,166 +1,182 @@
-        @include('layout.head')
+@include('layout.head')
 
-        <body class="antialiased">
-            <div class="slider-container">
+<body class="antialiased">
+    <div class="slider-container">
 
-                <div class="slides">
-                    <img src="https://pub-files.howxm.com/ae/990f9f067d2efb34224d05663f66455f/20230705180436168_ULykWp_c.jpg"
-                        class="slide">
-                    <img src="https://pub-files.howxm.com/ae/990f9f067d2efb34224d05663f66455f/20230705180436168_ULykWp_c.jpg"
-                        class="slide">
-                    <img src="https://pub-files.howxm.com/ae/990f9f067d2efb34224d05663f66455f/20230705180436168_ULykWp_c.jpg"
-                        class="slide">
-                </div>
+        <div class="slides">
+            <img src="https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fit,w_730,h_487/at/style/2024-09/color-analysis/color-analysis-5"
+                class="slide">
+            <img src="https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fit,w_730,h_487/at/style/2024-09/color-analysis/color-analysis-5"
+                class="slide">
+            <img src="https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fit,w_730,h_487/at/style/2024-09/color-analysis/color-analysis-5"
+                class="slide">
+        </div>
 
-                <div class="dots">
-                    <span>.</span>
-                    <span>.</span>
-                    <span>.</span>
-                </div>
+        <div class="dots">
+            <span>.</span>
+            <span>.</span>
+            <span>.</span>
+        </div>
 
-            </div>
-
-
-            <div class="category-section">
-                <div class="category-container">
-                    <button class="category active">Tất cả</button>
-                    <button class="category">Xã hội</button>
-                    <button class="category">Nhà đất</button>
-                    <button class="category">Đời sống</button>
-                    <button class="category">Video</button>
-                </div>
-            </div>
-            <section class="news-section">
-                <div class="news-title">
-                    <i class="fa-solid fa-newspaper"></i>
-                    <h2>Tin tức</h2>
-                </div>
-                <div class="news-container">
-                    <div class="news-main">
-                        <img
-                            src="https://elemental-cleaning.co.uk/wp-content/uploads/2024/06/Real-Estate-Provide-Image.png">
-                        <div class="news-main-text">
-                            <h3>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
-                                Where They Work</h3>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus,
-                                interdum porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id
-                                vitae...</p>
-                        </div>
-                    </div>
-                    <div class="news-side">
-                        <div class="news-item">
-                            <img
-                                src="https://www.areadomani.it/wp-content/uploads/2015/12/Fotografia-e-prospettiva-alcuni-esempi.jpg">
-                            <h3>Making a Housing Wage: Where Restaurant Workers Can They Work</h3>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                        </div>
-                        <div class="news-item">
-                            <img
-                                src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85,fit=scale-down,format=auto,trim=1841;0;1732;0,width=2560,height=2113/image/492259765/c41d14f3-5731-4b16-bf37-bfeb48648ab6.jpg">
-                            <h3>Making a Housing Wage: Where Restaurant Workers Can They Work</h3>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="video-section">
-                <div class="video-header">
-                    <h3>Video</h3>
-                    <a href="#">Xem tất cả</a>
-                </div>
-
-                <div class="video-container">
-                    <div class="video-main">
-                        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
-                        <div class="video-title">
-                            Đi dạo cạnh đường cao tốc Pháp Vân Cầu Giẽ ổn không?
-                        </div>
-                    </div>
+    </div>
 
 
-                    <div class="video-side">
-                        <div class="video-item">
-                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
-                            <h3>Making a Housing Wage: Where Restaurant .</h3>
-                        <p class="list-meta">456.204 views - 24/02/2020</p>
-
-                        </div>
-                        <div class="video-item">
-                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
-                            <h3>Making a Housing Wage: Where Restaurant .</h3>
-                        <p class="list-meta">456.204 views - 24/02/2020</p>
-
-                        </div>
-                        <div class="video-item">
-                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
-                            <h3>Making a Housing Wage: Where Restaurant .</h3>
-                        <p class="list-meta">456.204 views - 24/02/2020</p>
-
-                        </div>
-                        <div class="video-item">
-                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
-                            <h3>Making a Housing Wage: Where Restaurant </h3>
-                        <p class="list-meta">456.204 views - 24/02/2020</p>
-
-                        </div>
-
-                    </div>
-                </div>
-            </section>
-            <section class="news-list-section">
-                <div class="lists-header">
-                    <h3>Danh sách tin</h3>
-                </div>
-
-                <div class="list-item-container">
-                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
-                    <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
-                            Where They Work</h4>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
-                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
-                    </div>
-                </div>
-                </div>
-                <div class="list-item-container">
-                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
-                    <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
-                            Where They Work</h4>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
-                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
-                    </div>
-                </div>
-                <div class="list-item-container">
-                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6">
-                    <div class="list-content">
-                        <h4>Making a Housing Wage: Where Teachers, First Responders and Restaurant Workers Can Live
-                            Where They Work</h4>
-                        <p class="list-meta"><span>Xã hội</span> - Quang Anh Trần - 24/02/2020</p>
-
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit diam at feugiat purus, interdum
-                            porta sed. Ac ut hendrerit enim et scelerisque nullam lorem. Libero mi velit id vitae...</p>
-                    </div>
-                </div>
-
-
-
-                <div class="news-title">
-                    <button type="button" class="btn-more">
-                        Xem thêm
+    <div class="category-section">
+        <div class="category-container">
+            <a href="{{ route('home') }}">
+                <button class="category active">Tất cả</button>
+            </a>
+            @foreach ($categories as $category)
+                <a href="{{ route('category.show', $category->id) }}">
+                    <button class="category">
+                        {{ $category->name }}
                     </button>
+                </a>
+            @endforeach
+        </div>
+    </div>
+    <section class="news-section">
+        <div class="news-title">
+            <i class="fa-solid fa-newspaper"></i>
+            <h2>Tin tức</h2>
+        </div>
+        <div class="news-container">
+            @if ($featuredPosts->isNotEmpty())
+                @php $mainPost = $featuredPosts->first(); @endphp
+                <div class="news-main">
+                    <a href="{{ route('post.show', $mainPost->id) }}">
+                        <div class="image-box">
+                            <img src="{{ $mainPost->thumbnail }}" alt="{{ $mainPost->title }}">
+                            <i class="fa-regular fa-heart heart-icon like-btn {{ $mainPost->likePosts->contains(auth()->id()) ? 'liked' : '' }}"
+                                data-post-id="{{ $mainPost->id }}"></i>
+                        </div>
+                        <div class="news-main-text">
+                            <h3>{{ $mainPost->title }}</h3>
+                            <p class="list-meta">
+                                <span>{{ $mainPost->categories->name ?? '' }}</span>
+                                <b>{{ $mainPost->like_posts_count }} lượt thích - {{ $mainPost->users->name ?? '' }} -</b>
+                                {{ $mainPost->created_at->format('d/m/Y') }}
+                            </p>
+                            <p>{{ $mainPost->description ?? $mainPost->content }}</p>
+                        </div>
+                    </a>
                 </div>
+            @endif
+            <div class="news-side">
+                @foreach ($featuredPosts->skip(1) as $sidePost)
+                    <div class="news-item">
+                        <a href="{{ route('post.show', $sidePost->id) }}">
+                            <div class="image-box">
+                                <img src="{{ $sidePost->thumbnail }}" alt="{{ $sidePost->title }}">
+                                <i class="fa-regular fa-heart heart-icon like-btn" data-post-id="{{ $sidePost->id }}"></i>
+                            </div>
+                            <h3>{{ $sidePost->title }}</h3>
+                            <p class="list-meta">
+                                <span>{{ $sidePost->categories->name ?? '' }}</span>
+                                <b>{{ $sidePost->like_posts_count }} lượt thích - {{ $sidePost->users->name ?? '' }} -</b>
+                                {{ $sidePost->created_at->format('d/m/Y') }}
+                            </p>
+                        </a>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-            </section>
+    <section class="video-section">
+        <div class="video-header">
+            <h3>Video</h3>
+            @if($videoCat)
+                <a href="{{ route('category.show', $videoCat->id) }}">Xem tất cả</a>
+            @endif
+        </div>
+        <div class="video-container">
+            @if ($videoPosts->isNotEmpty())
+                @php $mainVideo = $videoPosts->first(); @endphp
+                <div class="video-main">
+                    <a href="{{ route('post.show', $mainVideo->id) }}">
+                        <img src="{{ $mainVideo->thumbnail }}" alt="{{ $mainVideo->title }}">
+                        <div class="video-overlay">
+                            <h3>{{ $mainVideo->title }}</h3>
+                            <p>
+                                <b>{{ $mainVideo->like_posts_count }} lượt thích - {{ $mainVideo->users->name ?? '' }} -</b>
+                                {{ $mainVideo->created_at->format('d/m/Y') }}
+                            </p>
+                        </div>
+                    </a>
+                </div>
+                <div class="video-side">
+                    @foreach ($videoPosts->skip(1) as $videoItem)
+                        <div class="video-item">
+                            <a href="{{ route('post.show', $videoItem->id) }}">
+                                <img src="{{ $videoItem->thumbnail }}" alt="{{ $videoItem->title }}">
+                                <h3>{{ $videoItem->title }}</h3>
+                                <p class="list-meta">
+                                    <b style="font-size:12px">{{ $videoItem->like_posts_count }} lượt thích -</b>
+                                    {{ $videoItem->created_at->format('d/m/Y') }}
+                                </p>
+                            </a>
+                        </div>
+                    @endforeach
+                </div>
+            @endif
+        </div>
+    </section>
 
-        </body>
+    <section class="news-list-section">
+        <div class="lists-header">
+            <h3>Danh sách tin</h3>
+        </div>
 
-        </html>
+        @forelse ($latestPosts as $post)
+            <a href="{{ route('post.show', $post->id) }}" class="list-item-container">
+                <img src="{{ $post->thumbnail }}" alt="{{ $post->title }}">
+                <div class="list-content">
+                    <h4>{{ $post->title }}</h4>
+                    <p class="list-meta">
+                        <span>{{ $post->categories->name ?? '' }}</span>
+                        <b>{{ $post->like_posts_count }} lượt thích - {{ $post->users->name ?? '' }} -</b>
+                        {{ $post->created_at->format('d/m/Y') }}
+                    </p>
+                    <p>{{ $post->description ?? $post->content }}</p>
+                </div>
+            </a>
+        @empty
+            <p style="text-align:center; padding:40px; color:#888;">Chưa có bài viết nào.</p>
+        @endforelse
+
+        <div class="news-title">
+            {{ $latestPosts->appends(request()->query())->links() }}
+            <!-- phân trang -->
+        </div>
+    </section>
+
+</body>
+
+</html>
+
+<script>
+    document.querySelectorAll('.like-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            var postId = this.dataset.postId;
+            var self = this;
+            fetch('/post/' + postId + '/like', {
+                method: 'POST',
+                headers: {
+                    'X-CSRF-TOKEN': '{{ csrf_token() }}',
+                    'Content-Type': 'application/json'
+                }
+            })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        self.classList.toggle('liked', data.liked);
+                    } else if (data.redirect) {
+                        window.location.href = data.redirect;
+                    }
+                });
+        });
+    });
+</script>

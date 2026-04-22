@@ -29,6 +29,6 @@ class Comments extends Model
 
     public function users()
     {
-        return $this->hasMany(Users::class, 'created_by');
+        return $this->belongsTo(User::class, 'created_by');
     }
 }

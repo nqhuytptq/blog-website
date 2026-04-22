@@ -1,6 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Frontend\HomeController;
+use App\Http\Controllers\Frontend\CategoryController;
+use App\Http\Controllers\Frontend\PostController;
 
 /*
 |--------------------------------------------------------------------------
@@ -13,18 +16,22 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
-Route::get('/view', function () {
-    return view('view');
-});
-Route::get('/list', function () {
-    return view('list');
-});
-Route::get('/admin', function () {
-    return view('admin.head');
-});
-Route::get('/user', function () {
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/category/{id}', [CategoryController::class, 'show'])->where('id', '[0-9]+')
+    ->name('category.show');
+Route::get('/post/{id}', [PostController::class, 'show'])->where('id', '[0-9]+')
+    ->name('post.show');
+
+
+Route::post('/post/{id}/like', [PostController::class, 'toggleLike'])->where('id', '[0-9]+')
+    ->name('post.like')->middleware('auth');
+
+
+
+
+Route::get('/profile', function () {
     return view('user');
-});
+})->name('profile');
+
+
+require __DIR__ . '/auth.php';
