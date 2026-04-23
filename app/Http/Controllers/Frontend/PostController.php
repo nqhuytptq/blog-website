@@ -21,11 +21,14 @@ class PostController extends Controller
             die;
         }
 
-  $list_lien_quan = Posts::where('category_id'
-  , $post->category_id)->orderBy('created_at', 'desc')->get();
+        $list_lien_quan = Posts::where(
+            'category_id'
+            ,
+            $post->category_id
+        )->orderBy('created_at', 'desc')->get();
         $array_lien_quan = [];
         $dem = 0;
-            foreach ($list_lien_quan as $rp) {
+        foreach ($list_lien_quan as $rp) {
             if ($rp->id != $post->id) {
                 array_push($array_lien_quan, $rp);
                 $dem++;
@@ -35,15 +38,16 @@ class PostController extends Controller
             }
         }
 
-  $relatedPosts = collect($array_lien_quan);
+        $relatedPosts = collect($array_lien_quan);
         $all_posts = Posts::all();
         foreach (
             $all_posts as $bai_viet) {
-          $bai_viet->like_posts_count = count(
-              $bai_viet->likePosts);
+            $bai_viet->like_posts_count = count(
+                $bai_viet->likePosts
+            );
         }
         $trendingPosts = $all_posts->sortByDesc('like_posts_count')
-        ->take(4);
+            ->take(4);
 
         $isLiked = false;
         if (Auth::check() == true) {
@@ -59,9 +63,9 @@ class PostController extends Controller
 
         return view('view', [
             'post' => $post,
-          'relatedPosts' => $relatedPosts,
+            'relatedPosts' => $relatedPosts,
             'trendingPosts' => $trendingPosts,
-'isLiked' => $isLiked,
+            'isLiked' => $isLiked,
             'likeCount' => $likeCount
         ]);
     }
@@ -82,30 +86,28 @@ class PostController extends Controller
 
         $danh_sach_liker = $post->likePosts;
         foreach (
-            $danh_sach_liker as $liker) 
-            {
+            $danh_sach_liker as $liker) {
             if ($liker->id == $user_id) {
                 $da_like_roi = true;
             }
         }
 
-        if ($da_like_roi == true) 
-        {
-          $post->likePosts()
-          ->detach($user_id);
-          $liked = false;
+        if ($da_like_roi == true) {
+            $post->likePosts()
+                ->detach($user_id);
+            $liked = false;
         } else {
-             $post->likePosts()->attach($user_id);
-             $liked = true;
+            $post->likePosts()->attach($user_id);
+            $liked = true;
         }
 
 
         $likeCount = count($post->likePosts);
         if ($da_like_roi == true) {
-            $likeCount = $likeCount 
-            - 1;
+            $likeCount = $likeCount
+                - 1;
         } else {
-             $likeCount = $likeCount + 1;
+            $likeCount = $likeCount + 1;
         }
 
         return response()->json([
